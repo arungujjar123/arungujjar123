@@ -61,7 +61,7 @@ open_to:    AI / ML Engineer · Backend Engineer · SDE-1
 <td width="50%" valign="top">
 
 ### 🔐 IIIT Sri City
-**AI / Full-Stack Engineer Intern** — *under Prof. Kartik Sutradhar*
+**AI Engineer Intern** — *under Prof. Kartik Sutradhar*
 `Jan 2026 – Apr 2026`
 
 - Built an **Agentic Cryptography Copilot** with custom function calling to verify `(t, n)` threshold security parameters
