@@ -64,7 +64,6 @@ open_to:    AI / ML Engineer · Backend Engineer · SDE-1
 **AI / Full-Stack Engineer Intern** — *under Prof. Kartik Sutradhar*
 `Jan 2026 – Apr 2026`
 
-- Architected a **PPML pipeline** integrating **Shamir's Secret Sharing** with **Federated Learning** for secure multi-party gradient aggregation
 - Built an **Agentic Cryptography Copilot** with custom function calling to verify `(t, n)` threshold security parameters
 - Engineered an **NL → MPC engine** compiling confidentiality constraints into executable SSS protocols
 - Implemented polynomial generation, share computation & **Lagrange interpolation** with BigInt arithmetic
