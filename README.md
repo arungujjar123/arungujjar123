@@ -201,7 +201,19 @@ An immutable, ACID-compliant ledger where balances are *derived*, never stored.
 
 </td>
 <td width="50%" valign="top">
-  
+
+### 🚨 [Incident Copilot](https://github.com/arungujjar123/Incident-copilot)
+**AI On-Call Engineer**
+
+An agent that investigates production incidents, finds the root cause with evidence and writes the postmortem.
+
+- **ReAct agent over 6 read-only tools**: PromQL, Loki logs, Jaeger traces, live Postgres/Redis checks, runbook search
+- Runs as a **durable Temporal workflow**: survives worker crashes without repeating LLM calls
+- **Human-in-the-loop**: proposes a safe fix and applies it only after approval, then confirms recovery
+- Hybrid RAG (BM25 + embeddings, RRF) over runbooks; scored against **8 injected chaos faults** with an answer key
+
+`Python` `Temporal` `FastAPI` `Prometheus` `Loki` `Jaeger` `Docker`
+
 </td>
 </tr>
 </table>
