@@ -76,47 +76,6 @@ open_to:    AI / ML Engineer · Backend Engineer · SDE-1
 
 ---
 
-## <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="28"> Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp&theme=dark" alt="languages" />
-
-**Backend & APIs**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,redis,postman&theme=dark" alt="backend" />
-
-**AI / LLM Engineering**
-
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/Agno_Multi--Agent-5A3FD6?style=flat-square" />
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenAI_GPT--4o-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" />
-<img src="https://img.shields.io/badge/ChromaDB-FFC107?style=flat-square&logoColor=black" />
-<img src="https://img.shields.io/badge/RAG_Pipelines-1F6FEB?style=flat-square" />
-<img src="https://img.shields.io/badge/Function_Calling-A371F7?style=flat-square" />
-<img src="https://img.shields.io/badge/Semantic_Caching-00897B?style=flat-square" />
-<img src="https://img.shields.io/badge/Federated_Learning-D81B60?style=flat-square" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite,html,css&theme=dark" alt="frontend" />
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis&theme=dark" alt="databases" />
-
-**MLOps, Cloud & DevOps**
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,githubactions,grafana,prometheus,git,linux,vercel&theme=dark" alt="devops" />
-
-</div>
-
----
-
 ## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> Featured Projects
 
 <table>
@@ -223,6 +182,47 @@ An agent that investigates production incidents, finds the root cause with evide
 ### 🔬 Also worth a look
 
 [![LMS](https://img.shields.io/badge/🎓_Learning_Management_System-Node_·_React_·_RBAC-00897B?style=for-the-badge)](https://github.com/arungujjar123/Learning-management-system-backend)
+
+</div>
+
+---
+
+## <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="28"> Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,java,c,cpp&theme=dark" alt="languages" />
+
+**Backend & APIs**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,redis,postman&theme=dark" alt="backend" />
+
+**AI / LLM Engineering**
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/Agno_Multi--Agent-5A3FD6?style=flat-square" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI_GPT--4o-412991?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" />
+<img src="https://img.shields.io/badge/ChromaDB-FFC107?style=flat-square&logoColor=black" />
+<img src="https://img.shields.io/badge/RAG_Pipelines-1F6FEB?style=flat-square" />
+<img src="https://img.shields.io/badge/Function_Calling-A371F7?style=flat-square" />
+<img src="https://img.shields.io/badge/Semantic_Caching-00897B?style=flat-square" />
+<img src="https://img.shields.io/badge/Federated_Learning-D81B60?style=flat-square" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite,html,css&theme=dark" alt="frontend" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis&theme=dark" alt="databases" />
+
+**MLOps, Cloud & DevOps**
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,githubactions,grafana,prometheus,git,linux,vercel&theme=dark" alt="devops" />
 
 </div>
 
