@@ -32,7 +32,7 @@ focus:
 currently:
   - Shipping an LLM gateway with circuit-breaker failover + semantic cache
   - Privacy-preserving ML (Shamir Secret Sharing + Federated Learning)
-  - 200+ DSA problems solved across competitive platforms
+  - 500+ DSA problems solved across competitive platforms
 
 philosophy: "If an LLM can silently be wrong, the rules — not the model — decide."
 open_to:    AI / ML Engineer · Backend Engineer · SDE-1
@@ -222,7 +222,7 @@ An immutable, ACID-compliant ledger where balances are *derived*, never stored.
   Deployed the Abhisarga event platform supporting **1,000+ concurrent users**; improved Core Web Vitals and cut server response time under peak load.
 - 🧩 **Hackathon Organizer & Problem Setter** — IIIT Sri City *(2024)*
   Authored **25+ algorithmic challenges** for **300+ participants**; automated evaluation pipelines cut judging time by **60%**.
-- ⚔️ **Competitive Programming** — Solved **200+ DSA problems** across competitive coding platforms.
+- ⚔️ **Competitive Programming** — Solved **500+ DSA problems** across competitive coding platforms.
 - 🔐 **Research Internship** — Privacy-Preserving ML under Prof. Kartik Sutradhar, IIIT Sri City.
 
 ---
