@@ -235,7 +235,7 @@ An agent that investigates production incidents, finds the root cause with evide
 - 🧩 **Hackathon Organizer & Problem Setter** — IIIT Sri City *(2024)*
   Authored **25+ algorithmic challenges** for **300+ participants**; automated evaluation pipelines cut judging time by **60%**.
 - ⚔️ **Competitive Programming** — Solved **500+ DSA problems** across competitive coding platforms.
-- 🔐 **Research Internship** — Privacy-Preserving ML under Prof. Kartik Sutradhar, IIIT Sri City.
+- 🔐 **AI Engineer Intern** — Privacy-Preserving ML under Prof. Kartik Sutradhar, IIIT Sri City.
 
 ---
 
