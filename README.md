@@ -210,8 +210,6 @@ An immutable, ACID-compliant ledger where balances are *derived*, never stored.
 
 ### 🔬 Also worth a look
 
-[![Shamir MPC Visualizer](https://img.shields.io/badge/🔐_Shamir_MPC_Visualizer-Next.js_·_TypeScript_·_KaTeX-1F6FEB?style=for-the-badge)](https://github.com/arungujjar123/Multiparty-Summation)
-[![AI Support System](https://img.shields.io/badge/🤖_RAG_Support_Agent-FastAPI_·_LangChain_·_Groq-A371F7?style=for-the-badge)](https://github.com/arungujjar123/Ai-support-system)
 [![LMS](https://img.shields.io/badge/🎓_Learning_Management_System-Node_·_React_·_RBAC-00897B?style=for-the-badge)](https://github.com/arungujjar123/Learning-management-system-backend)
 
 </div>
