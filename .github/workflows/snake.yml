@@ -33,7 +33,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=trueshow_icons=true&hide_rank=true&include_all_commits=true&icon_color=A371F7&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1F6FEB&text_color=C9D1D9
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&include_all_commits=true&icon_color=A371F7&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1F6FEB&text_color=C9D1D9
           path: cards/github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
