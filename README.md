@@ -243,8 +243,8 @@ An agent that investigates production incidents, finds the root cause with evide
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=arungujjar123&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1F6FEB&icon_color=A371F7&text_color=C9D1D9" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arungujjar123&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1F6FEB&text_color=C9D1D9" alt="Top Languages" />
+<img height="165" src="https://raw.githubusercontent.com/arungujjar123/arungujjar123/output/github-stats.svg" alt="GitHub Stats" />
+<img height="165" src="https://raw.githubusercontent.com/arungujjar123/arungujjar123/output/top-langs.svg" alt="Top Languages" />
 
 <br/><br/>
 
